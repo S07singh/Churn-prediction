@@ -1,0 +1,14 @@
+{
+    "best_params": {
+        "n_estimators": 500,
+        "max_depth": 10,
+        "learning_rate": 0.01348380475444614,
+        "subsample": 0.6200989145126997,
+        "colsample_bytree": 0.8011480289115229,
+        "min_child_weight": 1,
+        "gamma": 0.16027813978043606
+    },
+    "best_cv_f1_score": 0.8633119459028331,
+    "n_trials": 100,
+    "optimization_date": "2026-01-09 11:58:02"
+}

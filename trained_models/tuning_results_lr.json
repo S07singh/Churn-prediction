@@ -1,0 +1,12 @@
+{
+    "best_params": {
+        "penalty": "l2",
+        "C": 0.41133505708271806,
+        "solver": "liblinear",
+        "max_iter": 1526,
+        "class_weight": null
+    },
+    "best_cv_f1_score": 0.7840029983171679,
+    "n_trials": 100,
+    "optimization_date": "2026-01-09 11:58:02"
+}

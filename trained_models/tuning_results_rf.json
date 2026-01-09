@@ -1,0 +1,13 @@
+{
+    "best_params": {
+        "n_estimators": 500,
+        "max_depth": 15,
+        "min_samples_split": 2,
+        "min_samples_leaf": 1,
+        "max_features": "log2",
+        "class_weight": null
+    },
+    "best_cv_f1_score": 0.8629037899334921,
+    "n_trials": 100,
+    "optimization_date": "2026-01-09 11:58:02"
+}
